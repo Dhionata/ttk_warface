@@ -34,3 +34,9 @@ Calculadora em **Kotlin (JVM)** para análise de **TTK (Time-To-Kill)** e desemp
 ## 🔒 Segurança
 
 Consulte [SECURITY.md](SECURITY.md) para reporte responsável de vulnerabilidades.
+
+---
+
+## 📄 Licença
+
+Distribuído sob a licença **GNU General Public License v3.0 (GPL-3.0)**. Consulte [LICENSE](LICENSE) para detalhes.
